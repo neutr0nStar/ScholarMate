@@ -8,7 +8,7 @@ from backend.core.settings import settings
 from backend.schemas.paper import PaperModel
 from backend.services.paper_parser import hash_pdf_file, pdf_to_md
 
-router = APIRouter(prefix="/papers", tags=["papers"])
+router = APIRouter(prefix="/paper", tags=["papers"])
 
 
 @router.get("/")

@@ -1,3 +1,4 @@
+from typing import Literal
 from pydantic_settings import BaseSettings
 
 
@@ -10,6 +11,9 @@ class Settings(BaseSettings):
 
     # File upload
     UPLOAD_DIR: str = "uploads"
+
+    # PDF processor
+    PDF_PROCESSOR: Literal['Marker', 'PyMuPDF4LLM'] = 'PyMuPDF4LLM'
 
 
 settings = Settings()
